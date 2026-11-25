@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+# Cada ejercicio nuevo: cargo new ejercicios/<nombre>
+members = ["ejercicios/*"]
+exclude = ["rustlings"]
+
+[workspace.package]
+edition = "2024"
