@@ -31,5 +31,31 @@ fn main() {
     // SHOW FIBONACCI SUQUENCE
     // =======================
     // Create variable
+    let mut counter = String::new();
 
+    println!("Introduce the number you want:");
+    io::stdin()
+        .read_line(&mut counter)
+        .expect("Couldn't read the line");
+    let counter: usize = counter.trim().parse()
+        .expect("You have to introduce a number");
+    println!("");
+
+    let mut count = 0;
+    let mut listado = 1;
+
+    let mut number1 = 0;
+    let mut number2 = 1;
+
+    while count < counter {
+        println!("{listado}º: {number1}");
+
+        let number3 = number1 + number2;
+
+        number1 = number2;
+        number2 = number3;
+
+        count += 1;
+        listado += 1;
+    }
 }
